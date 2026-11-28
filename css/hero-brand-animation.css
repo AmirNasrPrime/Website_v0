@@ -1,0 +1,30 @@
+/* The SVG artwork has a transparent canvas and completes one 6.4s pass. */
+.hero__brand-animation {
+  position: absolute;
+  z-index: var(--z-hero-ui);
+  top: calc(var(--nav-h) + clamp(12px, 3vh, 32px));
+  left: 50%;
+  width: min(37vw, 480px);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.hero__brand-animation img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .hero__brand-animation {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(65vw, 300px);
+    margin-top: calc(var(--nav-h) + env(safe-area-inset-top));
+    align-self: center;
+    transform: none;
+  }
+
+  .hero .hero__ui { padding-top: 0; }
+}
