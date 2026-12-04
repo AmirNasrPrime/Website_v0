@@ -53,11 +53,10 @@
   /* Keep the approved type size and a steady gap below the mobile header. */
   .hero__identity{padding-top:calc(env(safe-area-inset-top) + var(--nav-h) + 24px)}
   .hero__meaning{font-size:1rem}
-  .hero__ui{padding-block:28px 0}
+  /* Give the acronym animation its own space above the main hero text. */
+  .hero__ui{padding-block:clamp(64px,10svh,88px) 0}
   .hero__copy{max-width:100%}
   .hero .t-lede{max-width:34ch}
-  .hero__cta{margin-top:var(--s-5)}
-  .hero__cta .btn{width:100%;max-width:340px;min-height:49px;justify-content:center}
   .hero__rail{margin-top:var(--s-6);
     padding-block:var(--s-3) calc(var(--s-4) + env(safe-area-inset-bottom))}
   .hero__railin{justify-content:center;padding-top:var(--s-3)}
@@ -65,7 +64,7 @@
   .hero__manual button{width:68px;height:68px}
   /* the small phones, and any phone the address bar has just expanded on */
   @media (max-height:700px){
-    .hero__ui{padding-block:20px 0}
+    .hero__ui{padding-block:52px 0}
     .hero__rail{margin-top:var(--s-4)}
     .hero .t-lede{font-size:var(--fs-small);max-width:32ch}
   }
@@ -129,11 +128,9 @@
   :root{--logo-w:clamp(187.5px,25vw,225px);--aws-h:19px;--aws-pad:14px}
   .nav__sub{display:none}
   .hero__identity{padding-top:calc(var(--nav-h) + env(safe-area-inset-top) + 14px)}
-  .hero__ui{padding-block:20px 0}
+  .hero__ui{padding-block:44px 0}
   .hero .t-lede{font-size:var(--fs-small);max-width:52ch}
   .hero h1{margin-bottom:8px}
-  .hero__cta{margin-top:var(--s-4)}
-  .hero__cta .btn{min-height:42px;width:auto}
   .hero__rail{margin-top:var(--s-3);
     padding-block:6px calc(8px + env(safe-area-inset-bottom))}
   .hero__railin{padding-top:8px}
