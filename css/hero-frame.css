@@ -6,6 +6,7 @@
 .nav__logo{scale:1;max-height:calc(var(--nav-h) - 16px);object-fit:contain}
 .nav__symbol{flex:none;width:clamp(64px,7.5vw,100px);height:auto;
   max-height:calc(var(--nav-h) - 16px);object-fit:contain}
+.nav__static-logo{display:none}
 .nav__meaning{display:flex;flex:none;gap:.5em;max-width:none;text-align:left;white-space:nowrap}
 .nav__meaning .hero__meaning-line{flex-wrap:nowrap}
 
@@ -48,9 +49,10 @@
 @media(max-width:1079px){.nav__act{margin-inline-start:auto}}
 @media(max-width:900px){
   :root{--nav-h:62px}
-  .nav__brand{gap:12px}
-  .nav__symbol{width:80px}
-  .nav__meaning{display:grid;gap:5px;white-space:normal}
+  .nav__brand{gap:0}
+  .nav__symbol,.nav__meaning{display:none}
+  .nav__static-logo{display:block;width:clamp(204px,55vw,240px);height:auto;
+    max-height:calc(var(--nav-h) - 12px);object-fit:contain}
   #hero .hero__ui{grid-template-columns:minmax(0,1fr);gap:clamp(12px,2.5svh,24px)}
   #hero .t-hero{font-size:min(clamp(1.7rem,8.8vw,3.75rem),7.3svh)}
   #hero .t-lede{font-size:1rem;line-height:1.5;max-width:50ch}
@@ -81,12 +83,4 @@
   #hero .t-lede{font-size:.875rem;line-height:1.4}
   #hero .hero__news-title{font-size:.875rem;line-height:1.4}
   #hero .hero__inst{display:none}
-}
-/* Keep the approved animation size on narrow phones by using two header rows. */
-@media(max-width:424px){
-  :root{--nav-h:112px}
-  .nav__in{position:relative}
-  .nav__brand{display:grid;grid-template-columns:max-content;grid-template-rows:44px auto;gap:4px}
-  .nav__symbol{width:80px;max-height:44px;justify-self:start}
-  .nav__act{position:absolute;right:max(var(--gutter),env(safe-area-inset-right));top:8px}
 }
