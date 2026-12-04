@@ -66,6 +66,7 @@
 <link rel="stylesheet" href="css/site-fixes.css?v=4">
 <link rel="preload" as="image" href="media/hero-field-poster.jpg">
 <link rel="stylesheet" href="css/about-refine.css?v=4">
+<link rel="stylesheet" href="css/hero-frame.css?v=partner-rail-1">
 </head>
 
 <body>
@@ -84,15 +85,6 @@ document.documentElement.classList.add('js');
       <img class="nav__logo" src="assets/prime-cae-lockup.png" alt="PRIME-CAE" width="285" height="62">
       <span class="nav__sub">AI-Native<br>Computer-Aided Engineering</span>
     </a>
-    <div class="nav__partners">
-      <div class="nav__partner-logos">
-        <img class="nav__aws" src="assets/powered-by-aws.png" alt="Powered by AWS" width="200" height="72" decoding="async">
-        <div class="nav__inception">
-          <img src="assets/nvidia-wordmark-white.svg" alt="NVIDIA" width="164" height="30">
-          <span>Inception Program</span>
-        </div>
-      </div>
-    </div>
 
     <nav class="nav__links" id="navLinks" aria-label="Primary">
       <a class="nav__a" href="https://www.prime-cae.com/">Home</a>
@@ -177,11 +169,13 @@ document.documentElement.classList.add('js');
         <span>FIELD<b>PHYSICS FIELD</b></span>
         <span>STATE<b>SOLVED</b></span>
       </div>
-      <a class="scroll-cue" href="#about">Scroll to explore <i></i></a>
-      <nav class="hero__rail-links" aria-label="Explore PRIME-CAE">
-        <a href="#about">About <span aria-hidden="true">↗</span></a>
-        <a href="#layer">PRIME-CAE <span aria-hidden="true">↗</span></a>
-      </nav>
+      <div class="hero__partners" role="group" aria-label="Technology programs">
+        <img class="hero__aws" src="assets/powered-by-aws.png" alt="Powered by AWS" width="200" height="72" decoding="async">
+        <div class="hero__inception">
+          <img src="assets/nvidia-wordmark-white.svg" alt="NVIDIA" width="164" height="30">
+          <span>Inception Program</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
