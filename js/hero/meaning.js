@@ -1,4 +1,4 @@
-/* The full phrase resolves into the original PRIME-CAE wordmark, once. */
+/* Measure the logo letters for the phrase-to-wordmark animation's minute cycle. */
 export function initHeroMeaning() {
   const meaning = document.querySelector('.hero__meaning');
   if (!meaning) return;

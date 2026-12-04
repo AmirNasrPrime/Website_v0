@@ -114,22 +114,25 @@
 .hero__initial--e{width:.83em}
 .hero__suffix{position:absolute;left:var(--suffix-x,0px);top:var(--suffix-y,0px);
   width:2.967em;height:.82em;max-width:none;overflow:hidden;opacity:0;pointer-events:none}
-/* Keep the two-line footprint throughout, so the headline never shifts. */
+/* Repeat every minute, holding the finished logo between each short sequence.
+   Keep the two-line footprint throughout, so the headline never shifts. */
 .hero__meaning.is-animated .hero__meaning-tail{
-  animation:hero-meaning-fade .6s ease 2.7s both}
+  animation:hero-meaning-fade 60s linear infinite}
 .hero__meaning.is-animated .hero__initial{
-  animation:hero-meaning-gather .9s cubic-bezier(.22,.61,.36,1) 3.5s both}
+  animation:hero-meaning-gather 60s linear infinite}
 .hero__meaning.is-animated .hero__suffix{
-  animation:hero-meaning-suffix .65s cubic-bezier(.22,.61,.36,1) 4.6s both}
+  animation:hero-meaning-suffix 60s linear infinite}
 .hero__meaning.is-paused :is(.hero__meaning-tail,.hero__initial,.hero__suffix){
   animation-play-state:paused}
-@keyframes hero-meaning-fade{from{opacity:1}to{opacity:0}}
+@keyframes hero-meaning-fade{
+  0%,4.5%{opacity:1;animation-timing-function:ease}
+  5.5%,100%{opacity:0}}
 @keyframes hero-meaning-gather{
-  from{transform:translate3d(0,0,0)}
-  to{transform:translate3d(var(--initial-x,0px),var(--initial-y,0px),0)}}
+  0%,5.833333%{transform:translate3d(0,0,0);animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  7.333333%,100%{transform:translate3d(var(--initial-x,0px),var(--initial-y,0px),0)}}
 @keyframes hero-meaning-suffix{
-  from{opacity:0;transform:translate3d(.8em,0,0)}
-  to{opacity:1;transform:translate3d(0,0,0)}}
+  0%,7.666667%{opacity:0;transform:translate3d(.8em,0,0);animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+  8.75%,100%{opacity:1;transform:translate3d(0,0,0)}}
 @media(prefers-reduced-motion:reduce){
   .hero__meaning.is-animated :is(.hero__meaning-tail,.hero__initial,.hero__suffix){animation:none}
 }
