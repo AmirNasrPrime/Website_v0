@@ -2,7 +2,7 @@
 :root{--nav-h:80px;--nav-partner-h:0px}
 .nav{padding-bottom:0}
 .nav__in{display:flex;height:var(--nav-h)}
-.nav__brand{flex:none;min-width:0;gap:8px;padding-block:0}
+.nav__brand{flex:none;min-width:0;gap:4px;padding-block:0}
 .nav__logo{scale:1;max-height:calc(var(--nav-h) - 16px);object-fit:contain}
 .nav__symbol{flex:none;width:clamp(64px,7.5vw,100px);height:auto;
   max-height:calc(var(--nav-h) - 16px);object-fit:contain}
