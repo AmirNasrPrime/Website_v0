@@ -6,7 +6,8 @@
 .nav__logo{scale:1;max-height:calc(var(--nav-h) - 16px);object-fit:contain}
 .nav__symbol{flex:none;width:clamp(64px,7.5vw,100px);height:auto;
   max-height:calc(var(--nav-h) - 16px);object-fit:contain}
-.nav__meaning{flex:none;max-width:none;text-align:left}
+.nav__meaning{display:flex;flex:none;gap:.5em;max-width:none;text-align:left;white-space:nowrap}
+.nav__meaning .hero__meaning-line{flex-wrap:nowrap}
 
 #hero{
   height:100vh;height:100svh;min-height:0;
@@ -47,6 +48,7 @@
   :root{--nav-h:62px}
   .nav__brand{gap:8px}
   .nav__symbol{width:clamp(32px,9.5vw,56px)}
+  .nav__meaning{display:grid;gap:5px;white-space:normal}
   #hero .hero__ui{grid-template-columns:minmax(0,1fr);gap:clamp(12px,2.5svh,24px)}
   #hero .t-hero{font-size:min(clamp(1.7rem,8.8vw,3.75rem),7.3svh)}
   #hero .t-lede{font-size:1rem;line-height:1.5;max-width:50ch}
