@@ -46,8 +46,8 @@
 @media(max-width:1079px){.nav__act{margin-inline-start:auto}}
 @media(max-width:900px){
   :root{--nav-h:62px}
-  .nav__brand{gap:8px}
-  .nav__symbol{width:clamp(32px,9.5vw,56px)}
+  .nav__brand{gap:12px}
+  .nav__symbol{width:80px}
   .nav__meaning{display:grid;gap:5px;white-space:normal}
   #hero .hero__ui{grid-template-columns:minmax(0,1fr);gap:clamp(12px,2.5svh,24px)}
   #hero .t-hero{font-size:min(clamp(1.7rem,8.8vw,3.75rem),7.3svh)}
@@ -81,10 +81,10 @@
   #hero .hero__inst{display:none}
 }
 /* Keep the approved animation size on narrow phones by using two header rows. */
-@media(max-width:374px){
-  :root{--nav-h:104px}
+@media(max-width:424px){
+  :root{--nav-h:112px}
   .nav__in{position:relative}
-  .nav__brand{display:grid;grid-template-columns:max-content;grid-template-rows:32px auto;gap:4px}
-  .nav__symbol{width:48px;max-height:32px;justify-self:start}
+  .nav__brand{display:grid;grid-template-columns:max-content;grid-template-rows:44px auto;gap:4px}
+  .nav__symbol{width:80px;max-height:44px;justify-self:start}
   .nav__act{position:absolute;right:max(var(--gutter),env(safe-area-inset-right));top:8px}
 }
