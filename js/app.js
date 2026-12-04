@@ -5,6 +5,7 @@
    ========================================================================== */
 import { initRanges } from './core/motion.js';
 import { initHeroSequence } from './hero/sequence.js';
+import { initHeroMeaning } from './hero/meaning.js';
 import { initNav } from './sections/nav.js';
 import { initStory } from './sections/story.js';
 import { initAbout } from './sections/about.js';
@@ -21,6 +22,7 @@ function safeInit(name, fn) {
 
 function boot() {
   safeInit('hero', initHeroSequence);      /* starts the hero film */
+  safeInit('hero meaning', initHeroMeaning);
   safeInit('nav', initNav);
   safeInit('story', initStory);
   safeInit('ranges', initRanges);

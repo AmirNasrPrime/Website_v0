@@ -50,7 +50,10 @@
      carries the structure rather than letting the crop take it */
   .hero__vid,.hero__poster{object-position:62% 50%}
   .hero__scan{display:none}            /* costs a repaint, reads as noise    */
-  .hero__ui{padding-block:calc(env(safe-area-inset-top) + var(--nav-h) + 26px) 0}
+  /* Keep the approved type size and a steady gap below the mobile header. */
+  .hero__identity{padding-top:calc(env(safe-area-inset-top) + var(--nav-h) + 24px)}
+  .hero__meaning{font-size:1rem}
+  .hero__ui{padding-block:28px 0}
   .hero__copy{max-width:100%}
   .hero .t-lede{max-width:34ch}
   .hero__cta{margin-top:var(--s-5)}
@@ -62,7 +65,7 @@
   .hero__manual button{width:68px;height:68px}
   /* the small phones, and any phone the address bar has just expanded on */
   @media (max-height:700px){
-    .hero__ui{padding-block:calc(env(safe-area-inset-top) + var(--nav-h) + 14px) 0}
+    .hero__ui{padding-block:20px 0}
     .hero__rail{margin-top:var(--s-4)}
     .hero .t-lede{font-size:var(--fs-small);max-width:32ch}
   }
@@ -125,7 +128,8 @@
     --nav-h:calc(var(--nav-main-h) + var(--nav-partner-h,0px))}
   :root{--logo-w:clamp(187.5px,25vw,225px);--aws-h:19px;--aws-pad:14px}
   .nav__sub{display:none}
-  .hero__ui{padding-block:calc(var(--nav-h) + env(safe-area-inset-top) + 10px) 0}
+  .hero__identity{padding-top:calc(var(--nav-h) + env(safe-area-inset-top) + 14px)}
+  .hero__ui{padding-block:20px 0}
   .hero .t-lede{font-size:var(--fs-small);max-width:52ch}
   .hero h1{margin-bottom:8px}
   .hero__cta{margin-top:var(--s-4)}
