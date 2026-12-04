@@ -263,9 +263,9 @@ function initHeroSequence() {
   heroFilm.begin();
 }
 
-/* ==== js/hero/meaning.js ============================================ */
-/* Measure the logo letters for the phrase-to-wordmark animation's minute cycle. */
-function initHeroMeaning() {
+/* ==== js/header/brand.js ============================================ */
+/* Keep the phrase's original size, then center the assembled wordmark beside the symbol. */
+function initBrandMeaning() {
   const meaning = document.querySelector('.hero__meaning');
   if (!meaning) return;
 
@@ -285,15 +285,16 @@ function initHeroMeaning() {
     const root = meaning.getBoundingClientRect();
     const bounds = initials.map(initial => initial.getBoundingClientRect());
     const origin = bounds[0];
+    const top = root.top + (root.height - origin.height) / 2;
     let x = origin.left;
 
     initials.forEach((initial, index) => {
       initial.style.setProperty('--initial-x', `${x - bounds[index].left}px`);
-      initial.style.setProperty('--initial-y', `${origin.top - bounds[index].top}px`);
+      initial.style.setProperty('--initial-y', `${top - bounds[index].top}px`);
       x += bounds[index].width;
     });
     meaning.style.setProperty('--suffix-x', `${x - root.left}px`);
-    meaning.style.setProperty('--suffix-y', `${origin.top - root.top}px`);
+    meaning.style.setProperty('--suffix-y', `${top - root.top}px`);
     syncPlayback();
     meaning.classList.add('is-animated');
   }
@@ -321,7 +322,9 @@ function initHeroMeaning() {
    PRIME-CAE · navigation, scroll progress, anchor handling
    ========================================================================== */
 
+
 function initNav() {
+  initBrandMeaning();
   const nav = $('#nav'), bar = $('#progressBar'), ind = $('#navInd');
   const links = $$('#navLinks .nav__a');
   const burger = $('#burger'), menu = $('#menu');
@@ -2659,7 +2662,6 @@ function initAccess() {
 
 
 
-
 const failed = [];
 function safeInit(name, fn) {
   try { fn(); }
@@ -2668,7 +2670,6 @@ function safeInit(name, fn) {
 
 function boot() {
   safeInit('hero', initHeroSequence);      /* starts the hero film */
-  safeInit('hero meaning', initHeroMeaning);
   safeInit('nav', initNav);
   safeInit('story', initStory);
   safeInit('ranges', initRanges);

@@ -1,5 +1,5 @@
-/* Measure the logo letters for the phrase-to-wordmark animation's minute cycle. */
-export function initHeroMeaning() {
+/* Keep the phrase's original size, then center the assembled wordmark beside the symbol. */
+export function initBrandMeaning() {
   const meaning = document.querySelector('.hero__meaning');
   if (!meaning) return;
 
@@ -19,15 +19,16 @@ export function initHeroMeaning() {
     const root = meaning.getBoundingClientRect();
     const bounds = initials.map(initial => initial.getBoundingClientRect());
     const origin = bounds[0];
+    const top = root.top + (root.height - origin.height) / 2;
     let x = origin.left;
 
     initials.forEach((initial, index) => {
       initial.style.setProperty('--initial-x', `${x - bounds[index].left}px`);
-      initial.style.setProperty('--initial-y', `${origin.top - bounds[index].top}px`);
+      initial.style.setProperty('--initial-y', `${top - bounds[index].top}px`);
       x += bounds[index].width;
     });
     meaning.style.setProperty('--suffix-x', `${x - root.left}px`);
-    meaning.style.setProperty('--suffix-y', `${origin.top - root.top}px`);
+    meaning.style.setProperty('--suffix-y', `${top - root.top}px`);
     syncPlayback();
     meaning.classList.add('is-animated');
   }

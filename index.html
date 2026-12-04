@@ -58,7 +58,7 @@
 <link rel="stylesheet" href="css/base.css?v=section-stories-1">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/hero.css?v=hero-minute-cycle-1">
+<link rel="stylesheet" href="css/hero.css?v=animated-header-1">
 <link rel="stylesheet" href="css/sections.css?v=mission-story-3">
 <link rel="stylesheet" href="css/mobile.css?v=hero-spacing-2">
 
@@ -66,7 +66,7 @@
 <link rel="stylesheet" href="css/site-fixes.css?v=4">
 <link rel="preload" as="image" href="media/hero-field-poster.jpg">
 <link rel="stylesheet" href="css/about-refine.css?v=4">
-<link rel="stylesheet" href="css/hero-frame.css?v=partner-rail-1">
+<link rel="stylesheet" href="css/hero-frame.css?v=animated-header-1">
 </head>
 
 <body>
@@ -82,8 +82,20 @@ document.documentElement.classList.add('js');
   <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
   <div class="shell nav__in">
     <a class="nav__brand" href="#top" aria-label="PRIME-CAE home">
-      <img class="nav__logo" src="assets/prime-cae-lockup.png" alt="PRIME-CAE" width="285" height="62">
-      <span class="nav__sub">AI-Native<br>Computer-Aided Engineering</span>
+      <img class="nav__symbol" src="assets/prime-cae-mark.png" alt="" aria-hidden="true" width="622" height="336">
+      <span class="hero__meaning nav__meaning" aria-hidden="true">
+      <span class="sr-only">Physics Reliability in Mechanical Engineering. PRIME-CAE.</span>
+      <span class="hero__meaning-line" aria-hidden="true">
+        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--p" viewBox="681 119 114 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">hysics</span></span>
+        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--r" viewBox="795 119 115 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">eliability</span></span>
+      </span>
+      <span class="hero__meaning-line" aria-hidden="true">
+        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--i" viewBox="910 119 38 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">n</span></span>
+        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--m" viewBox="948 119 127 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">echanical</span></span>
+        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--e" viewBox="1075 119 111 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">ngineering.</span></span>
+      </span>
+      <svg class="hero__suffix" viewBox="1186 119 398 110" aria-hidden="true" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg>
+    </span>
     </a>
 
     <nav class="nav__links" id="navLinks" aria-label="Primary">
@@ -122,22 +134,6 @@ document.documentElement.classList.add('js');
     <video class="hero__vid" id="heroVidB" muted playsinline preload="none" aria-hidden="true"></video>
     <div class="hero__scan" aria-hidden="true"></div>
     <div class="hero__grade" aria-hidden="true"></div>
-  </div>
-
-  <div class="shell hero__identity">
-    <p class="hero__meaning">
-      <span class="sr-only">Physics Reliability in Mechanical Engineering. PRIME-CAE.</span>
-      <span class="hero__meaning-line" aria-hidden="true">
-        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--p" viewBox="681 119 114 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">hysics</span></span>
-        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--r" viewBox="795 119 115 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">eliability</span></span>
-      </span>
-      <span class="hero__meaning-line" aria-hidden="true">
-        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--i" viewBox="910 119 38 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">n</span></span>
-        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--m" viewBox="948 119 127 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">echanical</span></span>
-        <span class="hero__meaning-word"><svg class="hero__initial hero__initial--e" viewBox="1075 119 111 110" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg><span class="hero__meaning-tail">ngineering.</span></span>
-      </span>
-      <svg class="hero__suffix" viewBox="1186 119 398 110" aria-hidden="true" focusable="false"><image href="assets/prime-cae-lockup.png" width="1584" height="344"/></svg>
-    </p>
   </div>
 
   <div class="hero__manual">
@@ -308,7 +304,7 @@ document.documentElement.classList.add('js');
 </footer>
 </main>
 
-<script src="js/prime.bundle.js?v=hero-meaning-animation-1" defer></script>
+<script src="js/prime.bundle.js?v=animated-header-1" defer></script>
 <noscript>
   <style>.hero__poster{opacity:1!important}</style>
 </noscript>
