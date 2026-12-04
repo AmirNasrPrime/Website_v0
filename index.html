@@ -66,7 +66,8 @@
 <link rel="stylesheet" href="css/site-fixes.css?v=4">
 <link rel="preload" as="image" href="media/hero-field-poster.jpg">
 <link rel="stylesheet" href="css/about-refine.css?v=4">
-<link rel="stylesheet" href="css/hero-frame.css?v=desktop-logo-150-7">
+<link rel="stylesheet" href="css/hero-frame.css?v=header-fit-2">
+<link rel="stylesheet" href="css/layer-match.css?v=1">
 </head>
 
 <body>
@@ -213,33 +214,34 @@ document.documentElement.classList.add('js');
 <div class="seam" data-from="navy" data-to="ice" aria-hidden="true"></div>
 
 <!-- ========================== 02 · WHAT PRIME-CAE IS ====================== -->
-<section class="section env" id="layer" data-env="ice" data-story>
+<section class="section env story-section" id="layer" data-env="ice" data-story>
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="shell story-layout">
-    <div class="story-copy">
-      <p class="story-label t-meta">What PRIME-CAE is</p>
-      <h2 class="t-h2">One engineering <span class="grad">intelligence layer</span></h2>
-      <p class="t-lede">Six things that normally live in six tools, held in one environment —
-        so a change in any of them is understood by all the others.</p>
+    <div class="orbit story-visual" id="orbit">
+      <canvas class="orbit__canvas" id="orbitCanvas" role="img"
+        aria-label="Generic structural engineering model demonstrating PRIME-CAE geometry, physics, data, AI, optimization and validation."></canvas>
+      <div class="orbit__nodes" id="orbitNodes">
+        <button class="orbit__node" type="button" data-node="geometry"     aria-pressed="true">Geometry</button>
+        <button class="orbit__node" type="button" data-node="physics"      aria-pressed="false">Physics</button>
+        <button class="orbit__node" type="button" data-node="data"         aria-pressed="false">Data</button>
+        <button class="orbit__node" type="button" data-node="ai"           aria-pressed="false">AI</button>
+        <button class="orbit__node" type="button" data-node="validation"   aria-pressed="false">Validation</button>
+        <button class="orbit__node" type="button" data-node="optimization" aria-pressed="false">Optimization</button>
+      </div>
     </div>
 
-    <div class="story-visual layer__visual" data-story-visual>
-      <div class="orbit" id="orbit">
-        <canvas class="orbit__canvas" id="orbitCanvas" role="img"
-          aria-label="Generic structural engineering model demonstrating PRIME-CAE geometry, physics, data, AI, optimization and validation."></canvas>
-        <div class="orbit__nodes" id="orbitNodes">
-          <button class="orbit__node" type="button" data-node="geometry"     aria-pressed="true">Geometry</button>
-          <button class="orbit__node" type="button" data-node="physics"      aria-pressed="false">Physics</button>
-          <button class="orbit__node" type="button" data-node="data"         aria-pressed="false">Data</button>
-          <button class="orbit__node" type="button" data-node="ai"           aria-pressed="false">AI</button>
-          <button class="orbit__node" type="button" data-node="validation"   aria-pressed="false">Validation</button>
-          <button class="orbit__node" type="button" data-node="optimization" aria-pressed="false">Optimization</button>
-        </div>
+    <div class="story-copy">
+      <div data-story-copy="lead">
+        <p class="story-label t-meta">The platform</p>
+        <h2 class="t-h2">One engineering <span class="grad">intelligence layer.</span></h2>
       </div>
-      <p class="layer__line">
-        <span class="t-micro" id="layerTag">GEOMETRY</span>
-        <span class="t-small" id="layerLine"></span>
-      </p>
+      <div data-story-copy="detail">
+        <p class="t-lede">Geometry, physics, data, AI, validation and optimization share one environment.</p>
+        <p class="layer__line">
+          <span class="t-micro" id="layerTag">GEOMETRY</span>
+          <span class="t-small" id="layerLine"></span>
+        </p>
+      </div>
     </div>
   </div>
 </section>
@@ -305,7 +307,7 @@ document.documentElement.classList.add('js');
 </footer>
 </main>
 
-<script src="js/prime.bundle.js?v=animated-header-1" defer></script>
+<script src="js/prime.bundle.js?v=header-fit-layer-match-2" defer></script>
 <noscript>
   <style>.hero__poster{opacity:1!important}</style>
 </noscript>

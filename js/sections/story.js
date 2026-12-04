@@ -3,7 +3,7 @@ import { $$, on, smooth } from '../core/dom.js';
 export function initStory() {
   const root = document.documentElement;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const copies = $$('[data-story] .story-copy');
+  const copies = $$('[data-story]:not(#layer) .story-copy');
   const visuals = $$('[data-story-visual], [data-story-card]');
   if (!copies.length) return;
 

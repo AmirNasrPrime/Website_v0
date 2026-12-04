@@ -7,6 +7,7 @@ import { initRanges } from './core/motion.js';
 import { initHeroSequence } from './hero/sequence.js';
 import { initNav } from './sections/nav.js';
 import { initStory } from './sections/story.js';
+import { initLayerStory } from './sections/layer-story.js';
 import { initAbout } from './sections/about.js';
 import { initLayer } from './sections/layer.js';
 import { initProducts } from './sections/products.js';
@@ -23,6 +24,7 @@ function boot() {
   safeInit('hero', initHeroSequence);      /* starts the hero film */
   safeInit('nav', initNav);
   safeInit('story', initStory);
+  safeInit('layer-story', initLayerStory);
   safeInit('ranges', initRanges);
 
   safeInit('about', initAbout);

@@ -103,3 +103,21 @@
   #hero{row-gap:8px;padding-top:calc(var(--nav-h) + env(safe-area-inset-top) + 8px);padding-bottom:max(8px,env(safe-area-inset-bottom))}
   #hero .hero__railin{padding-top:8px}
 }
+
+/* Use the full animation only when the complete phrase fits on one line.
+   Static is the safe default while fonts load and when JavaScript is absent. */
+.nav__symbol,.nav__meaning{display:none}
+.nav__static-logo{display:block;width:clamp(204px,55vw,240px);height:auto;
+  max-height:calc(var(--nav-h) - 12px);object-fit:contain}
+.nav__meaning{font-size:clamp(1.5rem,2.025vw,1.875rem);flex-wrap:nowrap}
+.nav__meaning .hero__meaning-line{flex-wrap:nowrap;white-space:nowrap}
+.nav__symbol{width:clamp(96px,11.25vw,150px)}
+.nav__brand.has-meaning-space{gap:4px}
+.nav__brand.has-meaning-space .nav__symbol{display:block}
+.nav__brand.has-meaning-space .nav__meaning{display:flex}
+.nav__brand.has-meaning-space .nav__static-logo{display:none}
+.nav__brand .nav__meaning--measure{
+  display:flex!important;position:fixed;left:0;top:-10000px;
+  width:max-content;max-width:none;visibility:hidden;pointer-events:none;
+}
+@media(min-width:901px){.nav__static-logo{width:360px;max-height:calc(var(--nav-h) - 24px)}}

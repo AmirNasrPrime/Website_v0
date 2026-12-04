@@ -1,0 +1,55 @@
+/* Match AXIOPHYS's platform chapter, scoped to this section only. */
+#layer.story-section{
+  display:grid;align-items:center;
+  min-block-size:calc(100svh - var(--nav-h) - env(safe-area-inset-top));
+  padding-block:clamp(30px,5svh,64px);
+}
+#layer .story-layout{
+  display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  align-items:center;gap:clamp(24px,6vw,115px);
+}
+#layer .story-copy{min-width:0;text-align:left;opacity:1}
+#layer .story-copy h2{max-width:18ch;margin-inline:0}
+#layer .story-copy .t-lede{margin-top:clamp(12px,2.5svh,30px);margin-inline:0}
+#layer .story-copy .t-small{margin-top:12px}
+#layer .story-copy .layer__line{
+  display:grid;justify-items:start;text-align:left;
+  margin:clamp(14px,3svh,30px) 0 0;padding-top:14px;
+  border-top:1px solid var(--env-line-strong);gap:6px;
+  width:auto;max-width:45ch;justify-self:auto;
+}
+#layer .story-copy .layer__line .t-small{margin:0;min-block-size:3.15em;color:var(--env-text-2)}
+.layer-story-track{
+  --story-top:calc(var(--nav-h) + env(safe-area-inset-top));
+  --story-runway:clamp(100px,18svh,185px);
+}
+.layer-story-track.story-track--pinned{min-block-size:calc(var(--story-height) + var(--story-runway))}
+.layer-story-track.story-track--pinned>#layer{position:sticky;top:var(--story-top)}
+.story-active #layer [data-story-copy="lead"]{opacity:var(--story-lead,1)}
+.story-active #layer [data-story-copy="detail"]{opacity:var(--story-detail,1)}
+.story-active #layer [data-story-copy]:focus-within{opacity:1}
+@media(max-width:999px){
+  #layer .story-layout{gap:clamp(20px,5vw,52px)}
+  #layer .story-layout .orbit{height:clamp(280px,48svh,440px)}
+}
+@media(max-height:520px){#layer .story-layout .orbit{height:auto}}
+@media(max-width:719px){
+  #layer.story-section{padding-block:22px}
+  #layer .story-layout{grid-template-columns:minmax(0,1fr);gap:18px}
+  #layer .story-copy h2{font-size:clamp(27px,7.7vw,42px)}
+  #layer .story-copy .t-lede{font-size:16px;line-height:1.55;margin-top:12px}
+  #layer .story-copy .t-small{font-size:14px}
+  #layer .story-layout .orbit{height:auto;gap:6px}
+  #layer .story-layout .orbit__canvas{height:clamp(155px,27svh,260px);min-height:0}
+  .layer-story-track{--story-runway:clamp(76px,13svh,125px)}
+}
+@media(max-width:719px) and (max-height:690px){
+  #layer.story-section{padding-block:16px}
+  #layer .story-layout{gap:14px}
+  #layer .story-layout .orbit__canvas{height:clamp(135px,24svh,175px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .layer-story-track.story-track--pinned{min-block-size:0}
+  .layer-story-track.story-track--pinned>#layer{position:relative;top:auto}
+  .story-active #layer [data-story-copy]{opacity:1}
+}

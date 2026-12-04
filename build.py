@@ -91,7 +91,7 @@ def unclosed_literal(src):
 def deps(path, src):
     out = []
     for m in IMPORT_RE.finditer(src):
-        spec = m.group(1)
+        spec = m.group(1).split("?", 1)[0]
         if not spec.startswith("."):
             sys.exit(f"bare import {spec!r} in {path} — vendor it locally instead")
         out.append(os.path.normpath(os.path.join(os.path.dirname(path), spec)))
