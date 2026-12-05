@@ -1,4 +1,4 @@
-import { initNav } from './sections/nav.js?v=header-fit-2';
+import { initNav } from './sections/nav.js?v=header-animation-85-1';
 initNav();
 
 const header = document.querySelector('#nav');

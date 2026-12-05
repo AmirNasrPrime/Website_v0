@@ -1,4 +1,4 @@
-/* Keep the phrase's original size, then center the assembled wordmark beside the symbol. */
+/* Animate the phrase into the wordmark beside the wing symbol. */
 export function initBrandMeaning() {
   const meaning = document.querySelector('.hero__meaning');
   if (!meaning) return;
@@ -31,7 +31,8 @@ export function initBrandMeaning() {
       .reduce((width, child) => width + Math.max(child.scrollWidth, child.getBoundingClientRect().width), 0);
     const available = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)
       - occupied - (parseFloat(style.columnGap) || 0) * (children.length - 1);
-    const required = probe.getBoundingClientRect().width + parseFloat(getComputedStyle(symbol).width) + 4;
+    const gap = parseFloat(getComputedStyle(brand).columnGap) || 0;
+    const required = probe.getBoundingClientRect().width + parseFloat(getComputedStyle(symbol).width) + gap;
     return required <= available - 2;
   }
 

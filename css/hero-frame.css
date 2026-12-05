@@ -121,3 +121,21 @@
   width:max-content;max-width:none;visibility:hidden;pointer-events:none;
 }
 @media(min-width:901px){.nav__static-logo{width:360px;max-height:calc(var(--nav-h) - 24px)}}
+
+/* Desktop header animation: preserve the approved size and halve the visible gap. */
+@media(min-width:901px){
+  .nav__meaning{font-size:clamp(1.275rem,1.72125vw,1.59375rem)}
+  .nav__brand{
+    --nav-wing-width:clamp(96px,11.25vw,150px);
+    --nav-wing-drawn-width:min(var(--nav-wing-width),calc((var(--nav-h) - 24px) * 622 / 336));
+  }
+  .nav__symbol{width:var(--nav-wing-width)}
+  .nav__brand,.nav__brand.has-meaning-space{gap:8px}
+  /* Include the contain padding, six transparent wing pixels and the P's inset.
+     Move only the text; the wing and the reserved header space stay in place. */
+  .nav__meaning:not(.nav__meaning--measure){
+    --nav-visible-gap:calc(8px + (var(--nav-wing-width) - var(--nav-wing-drawn-width)) / 2
+      + var(--nav-wing-drawn-width) * 6 / 622 + .037364em);
+    transform:translateX(calc(var(--nav-visible-gap) / -2));
+  }
+}

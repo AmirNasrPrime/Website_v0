@@ -2,7 +2,7 @@
    PRIME-CAE · navigation, scroll progress, anchor handling
    ========================================================================== */
 import { $, $$, on, clamp, scrollToSection } from '../core/dom.js';
-import { initBrandMeaning } from '../header/brand.js?v=header-fit-2';
+import { initBrandMeaning } from '../header/brand.js?v=header-animation-85-1';
 
 export function initNav() {
   initBrandMeaning();
